@@ -1,0 +1,37 @@
+{
+  "name": "activepieces-piece-agentapigate",
+  "version": "0.1.0",
+  "description": "Official Activepieces community piece for AgentAPIGate: 300+ real-time Google SERP, Webpage Markdown extraction, Reddit search, and B2B company enrichment APIs.",
+  "license": "MIT",
+  "author": "AgentAPIGate Engineering <dev@agentapigate.ai>",
+  "homepage": "https://agentapigate.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentapigate-dev/activepieces-piece-agentapigate.git"
+  },
+  "keywords": [
+    "activepieces",
+    "activepieces-piece",
+    "agentapigate",
+    "mcp",
+    "web-scraping",
+    "serp",
+    "b2b-enrichment"
+  ],
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "dependencies": {
+    "tslib": "2.6.2"
+  },
+  "peerDependencies": {
+    "@activepieces/pieces-common": "*",
+    "@activepieces/pieces-framework": "*",
+    "@activepieces/shared": "*"
+  }
+}
